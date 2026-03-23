@@ -1,0 +1,52 @@
+
+.hero {
+    position: relative;
+    margin: 20px auto;
+    width: 680px;
+    height: 620px;
+    border: 2px solid #ff00ff;
+    border-radius: 36px;
+    box-shadow: 0 0 12px 3px #0000ff;
+    background-image: url(../images/strange.jpg);
+    background-size: cover;
+    background-position: center bottom;
+    animation: hero 3.6s linear infinite;
+}
+
+@keyframes hero {
+    0% { filter: hue-rotate(0deg) grayscale(0.5) }
+    25% { filter: hue-rotate(20deg) grayscale(0) }
+    50% { filter: hue-rotate(0deg) grayscale(0) }
+    75% { filter: hue-rotate(-20deg) grayscale(0) }
+    100% { filter: hue-rotate(0deg) grayscale(0.5) }
+}
+
+.magic {
+    position: absolute;
+    transform: scale(0.5);
+    opacity: 0.5;
+    top: 120px;
+    left: -25px;
+}
+
+.magic-a1 {
+    animation: magic 1.2s linear infinite;
+}
+.magic-a2 {
+    animation: magic 2.4s linear infinite;
+}
+
+@keyframes magic {
+    0% {
+        filter: hue-rotate(0deg);
+        transform: scale(0.5), rotate(0deg);
+    }
+    50% {
+        filter: hue-rotate(360deg);
+        transform: scale(1.0) rotate(180deg);
+    }
+    100% {
+        filter: hue-rotate(0deg);
+        transform: scale(0.5) rotate(360deg);
+    }
+}

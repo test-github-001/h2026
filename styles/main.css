@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+80s+Fade&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gidole&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: radial-gradient(#770077, #440044, #000000, #000000);
+    min-height: 100vh;
+}
+
+header {
+    background-color: #000000;
+    padding: 20px;
+}
+
+header h2 {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+
+    font-family: "Gidole", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+}
+
+.header-gradient {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 120px;
+    font-family: "Rubik 80s Fade", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background: linear-gradient(60deg, #ffffff, #0000ff, #ff0000, #ffffff);
+    background-clip: text;
+    color: transparent; /* Скрываем родной цвет */
+    animation: header-gradient 3.6s linear infinite;
+}
+
+@keyframes header-gradient {
+    0% { filter: hue-rotate(0deg) }
+    100% { filter: hue-rotate(360deg) }
+}
+
+.neon {
+    color: #fff;
+    text-shadow: 
+      0 0 5px #fff,       /* Белое ядро */
+      0 0 10px #fff,      /* Внутреннее свечение */
+      0 0 20px #f0f,      /* Цветное свечение */
+      0 0 40px #f0f;      /* Дальнее сияние */
+}
+
+footer {
+    background-color: #000000;
+
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+
+    font-family: "Gidole", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+
+    border-top: 2px solid #ffffff;
+    box-shadow: 0 0 12px 3px #ff00ff;
+}
